@@ -1,0 +1,2 @@
+# diary-love
+buat kamu
